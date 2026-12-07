@@ -1,12 +1,10 @@
 # placeproto
 
-The PlaceProto landing page, served at https://placeproto.org (slice 3.1, BUILD-007). It is one page, the "Letter" layout Daniel chose on Oct 16 with the copy he wrote on Oct 19: the headline, the three principles (Simple, Grounded, Affordant), the call for collaborators, and one button, "Get in touch", that opens a short contact form. The footer names Iriai as sponsor and links to useiriai.com. Nothing else is served. This repository will also hold the `org.placeproto` lexicons once governance for the name exists.
+## Specs and plans
 
-## Design
+Do not add or maintain specs or plans in this repository. Open or update a PR in [iriai-spec](https://github.com/danielATiriai/iriai-spec) for product decisions, design, or implementation plans, and link the spec PR from the implementation PR. [Imported decisions and plans](https://github.com/danielATiriai/iriai-spec/blob/main/placeproto/legacy-specs/SPEC.md)
 
-Option F of the Oct 19 style round, "Cream and Cormorant": a light cream page in the ginger emoji's palette, Cormorant Garamond 600 for the headline, the wordmark and the italic principle names, Inter 400/600 for body and UI, a dark-brown button, and no artwork beyond the 🫚 mark. The two faces are self-hosted from `@fontsource` (Latin and Latin Extended subsets, OFL licenses shipped in `dist/fonts/`) so every visitor sees the same type. The mark is also the tab icon, as an SVG plus PNGs for Safari and the iPhone home screen (the page's own emoji needs Emoji 15.0, so Windows 10 and older phones show an empty box there).
-
-The contact form opens as a popover with a tan header strip, name and email side by side on desktop, the five roles as a grid of tiles, example placeholders, and a "We only use this to reply to you" line beside Cancel and Send. Nothing in it changes height as you fill it in: required fields are starred, an empty one is outlined in the accent color (with a visually hidden message for screen readers), and a failed send replaces the privacy line with "Not sent. Please try again."
+The PlaceProto landing page at https://placeproto.org introduces the protocol, identifies Iriai as its sponsor, and lets visitors contact the team. The build bundles the fonts and their licenses in `dist/fonts/`.
 
 ## The contact form
 
