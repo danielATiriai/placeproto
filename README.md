@@ -2,7 +2,7 @@
 
 ## Specs and plans
 
-Do not add or maintain specs or plans in this repository. Open or update a PR in [iriai-spec](https://github.com/danielATiriai/iriai-spec) for product decisions, design, or implementation plans, and link the spec PR from the implementation PR. [Imported decisions and plans](https://github.com/danielATiriai/iriai-spec/blob/main/placeproto/legacy-specs/README.md)
+Do not add or maintain specs or plans in this repository. Open or update a PR in [iriai-spec](https://github.com/danielATiriai/iriai-spec) for product decisions, design, or implementation plans, and link the spec PR from the implementation PR. [Imported decisions and plans](https://github.com/danielATiriai/iriai-spec/blob/main/placeproto/legacy-specs/SPEC.md)
 
 The PlaceProto landing page at https://placeproto.org introduces the protocol, identifies Iriai as its sponsor, and lets visitors contact the team. The build bundles the fonts and their licenses in `dist/fonts/`.
 
